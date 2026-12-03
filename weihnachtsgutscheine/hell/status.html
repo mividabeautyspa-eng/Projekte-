@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#33242a;--ink2:#6e5a5e;--gold-d:#a17834;
+ --gold:linear-gradient(115deg,#a47733 0%,#cfa95f 30%,#e9d29b 50%,#c9a157 70%,#a87c37 100%);
+ --line:linear-gradient(90deg,#b88f48,#e3c98f 50%,#b88f48)}
+html,body{width:1080px;height:1920px}
+body{font-family:'Lato',sans-serif;color:var(--ink);position:relative;overflow:hidden;
+ background:radial-gradient(ellipse 80% 55% at 50% 22%,#fffdf9 0%,rgba(255,253,249,0) 75%),linear-gradient(180deg,#fbf7f0 0%,#f5ede1 100%)}
+#fx{position:absolute;inset:0;pointer-events:none}
+.frame{position:absolute;inset:34px;border:1.5px solid;border-image:var(--line) 1}
+.frame2{position:absolute;inset:44px;border:.75px solid rgba(184,143,72,.55)}
+.wrap{position:relative;text-align:center;padding:200px 120px 0}
+.eyebrow{font-size:19px;letter-spacing:9px;text-transform:uppercase;font-weight:400;color:var(--gold-d)}
+.rule{width:90px;height:1px;background:var(--line);margin:22px auto 0}
+h1{font-family:'Playfair Display',serif;font-weight:500;font-size:84px;line-height:1.04;margin-top:26px;color:var(--ink);letter-spacing:-.3px}
+h1 em{display:inline-block;font-style:italic;font-weight:500;padding:0 8px 12px;
+ background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub2{font-family:'Playfair Display',serif;font-style:italic;font-size:29px;color:var(--gold-d);margin-top:0}
+.sub{font-size:23px;font-weight:300;color:var(--ink2);margin-top:10px;letter-spacing:.4px}
+.card{position:relative;margin-top:40px;background:rgba(255,255,255,.6);padding:32px 48px 26px;text-align:left;border:1px solid rgba(184,143,72,.6)}
+.card h2{font-family:'Playfair Display',serif;font-size:36px;font-weight:500;text-align:center;color:var(--ink)}
+.card .lead{text-align:center;font-size:22px;color:var(--ink2);margin:8px 0 16px;font-weight:300}
+.card .lead b{font-weight:700;color:var(--gold-d)}
+.opt{display:flex;gap:24px;align-items:center;padding:15px 0;border-top:1px solid rgba(184,143,72,.28)}
+.num{flex:0 0 48px;height:48px;border-radius:50%;border:1px solid #b88f48;display:flex;align-items:center;justify-content:center;
+ font-family:'Playfair Display',serif;font-style:italic;font-size:24px;color:var(--gold-d)}
+.opt b{display:block;font-size:25px;font-weight:700;color:var(--ink)}
+.opt small{display:block;font-size:19px;font-weight:300;color:var(--ink2);margin-top:3px;line-height:1.3}
+.big{position:relative;margin-top:46px;padding:32px 30px 26px;color:var(--ink);
+ background:linear-gradient(120deg,#c59d56 0%,#dcbf83 35%,#ead4a2 52%,#d6b574 70%,#c19650 100%)}
+.big:after{content:"";position:absolute;inset:9px;border:.75px solid rgba(255,255,255,.65);pointer-events:none}
+.big .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:#fbf7f0;color:var(--gold-d);border:1px solid #b88f48;
+ padding:6px 24px;font-size:15px;letter-spacing:6px;text-transform:uppercase;font-weight:700;white-space:nowrap}
+.big .t{font-family:'Playfair Display',serif;font-size:52px;font-weight:500;line-height:1.08;color:#2e1f24}
+.big .t em{font-style:italic}
+.big .s{font-size:22px;margin-top:10px;font-weight:700;color:#2e1f24;letter-spacing:.3px}
+.big .w{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;margin-top:4px;color:#4a3328}
+.foot{margin-top:36px}
+.foot .cta{font-size:24px;color:var(--ink);letter-spacing:.3px}
+.foot .cta b{color:var(--gold-d)}
+.foot .fine{font-size:15px;color:#9a8a80;margin-top:12px;letter-spacing:.6px}
+.wrap{padding-left:104px;padding-right:104px}
+.eyebrow{font-size:22px} h1{font-size:106px;margin-top:34px} .sub2{font-size:38px} .sub{font-size:28px;margin-top:12px}
+.card{margin-top:62px;padding:42px 50px 34px} .card h2{font-size:44px} .card .lead{font-size:26px;margin:10px 0 22px}
+.opt{padding:21px 0;gap:28px} .num{flex-basis:58px;height:58px;font-size:28px} .opt b{font-size:31px} .opt small{font-size:23px}
+.big{margin-top:70px;padding:46px 30px 36px} .big .t{font-size:62px} .big .s{font-size:26px;margin-top:16px} .big .w{font-size:25px}
+.big .tag{font-size:17px;top:-18px} .foot{margin-top:60px} .foot .cta{font-size:30px;line-height:1.4} .foot .fine{font-size:18px;margin-top:16px}
+</style></head><body>
+<svg id="fx" width="1080" height="1920" viewBox="0 0 1080 1920">
+ <defs>
+  <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#f2dfad"/><stop offset=".4" stop-color="#d1aa5e"/><stop offset=".7" stop-color="#b48638"/><stop offset="1" stop-color="#e2c57f"/></linearGradient>
+ </defs>
+ <g id="stars"></g>
+</svg>
+<div class="frame"></div><div class="frame2"></div>
+<div class="wrap">
+ <div class="eyebrow">Nur für meine Stammkundinnen</div>
+ <div class="rule"></div>
+ <h1>Eine Auszeit<br><em>verschenken</em></h1>
+ <div class="sub2">Zeit für Ruhe. Zeit nur für sich.</div>
+ <div class="sub">Mein Weihnachts-Dankeschön für deine Treue</div>
+ <div class="card">
+  <h2>Ab 100 € Gutscheinwert</h2>
+  <div class="lead">… suchst du dir dein Geschenk <b>im Wert von 30 €</b> selbst aus:</div>
+  <div class="opt"><div class="num">1</div><div><b>Upgrade für dich</b><small>als Extra bei deiner nächsten Behandlung</small></div></div>
+  <div class="opt"><div class="num">2</div><div><b>Upgrade zum Verschenken</b><small>kommt direkt mit auf den Gutschein</small></div></div>
+  <div class="opt"><div class="num">3</div><div><b>Goodie-Bag</b><small>persönlich für dich zusammengestellt, zum Behalten oder Weiterschenken</small></div></div>
+ </div>
+ <div class="big"><div class="tag">Mein Highlight</div>
+  <div class="t">250 € zahlen –<br><em>300 € schenken</em></div>
+  <div class="s">50 € lege ich dir obendrauf + eine Goodie-Bag dazu</div>
+  <div class="w">Geschenke im Wert von 80 € für dich</div>
+ </div>
+ <div class="foot">
+  <div class="cta">Nur bis <b>23. Dezember</b><br>Antworte einfach auf <b>diesen Status</b></div>
+  <div class="fine">Bonus nicht in bar auszahlbar · Einlösung nach Terminvereinbarung</div>
+ </div>
+</div>
+<script>
+const W=1080,H=1920,NS='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const g0=document.getElementById('stars');
+// slender four-point star: long vertical points, shorter horizontal, very thin waist
+function star(x,y,r,rot){
+ const h=r*.62,w=r*.045;
+ const g=el('g',{transform:`translate(${x} ${y}) rotate(${rot||0})`},g0);
+ el('path',{d:`M0 ${-r} Q${w} ${-w} ${h} 0 Q${w} ${w} 0 ${r} Q${-w} ${w} ${-h} 0 Q${-w} ${-w} 0 ${-r}Z`,fill:'url(#sg)'},g);
+ const d=r*.28,v=r*.03;
+ el('path',{d:`M0 ${-d} Q${v} ${-v} ${d} 0 Q${v} ${v} 0 ${d} Q${-v} ${v} ${-d} 0 Q${-v} ${-v} 0 ${-d}Z`,fill:'url(#sg)',transform:'rotate(45)',opacity:.85},g);
+}
+[[.87,.15,76],[.935,.24,24],[.80,.085,13],[.13,.915,48],[.205,.95,16]].forEach(([x,y,r])=>star(x*W,y*H,r));
+</script>
+</body></html>
