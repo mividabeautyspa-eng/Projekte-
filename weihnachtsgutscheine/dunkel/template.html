@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--champ:#e2c58f;--champ-d:#c9a96e;--cream:#f6ece0;--cream2:#e3d2bb}
+html,body{width:__W__px;height:__H__px}
+body{font-family:'Montserrat',sans-serif;font-weight:300;color:var(--cream);position:relative;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 0%,#5a2534 0%,#3a1622 55%,#2a0f18 100%)}
+#fx{position:absolute;inset:0;pointer-events:none}
+.frame{position:absolute;inset:34px;border:1px solid var(--champ-d)}
+.frame2{position:absolute;inset:44px;border:.75px solid rgba(201,169,110,.4)}
+.wrap{position:relative;text-align:center;padding:__PT__px 110px 0}
+.eyebrow{font-size:17px;letter-spacing:9px;text-transform:uppercase;font-weight:400;color:var(--champ)}
+.rule{width:80px;height:1px;background:var(--champ-d);margin:24px auto 0}
+h1{font-weight:200;font-size:72px;line-height:1.12;letter-spacing:12px;text-transform:uppercase;margin-top:34px;color:#fbf3e6}
+h1 span{color:var(--champ)}
+.sub2{font-size:25px;font-weight:300;letter-spacing:2px;color:var(--champ);margin-top:22px}
+.sub{font-size:20px;font-weight:200;letter-spacing:1px;color:var(--cream2);margin-top:10px}
+.card{margin-top:40px;border:1px solid rgba(201,169,110,.55);background:rgba(255,248,238,.04);padding:30px 46px 24px;text-align:left}
+.card h2{font-size:24px;font-weight:400;letter-spacing:6px;text-transform:uppercase;color:var(--champ);text-align:center}
+.card .lead{text-align:center;font-size:19px;font-weight:200;color:var(--cream2);margin:10px 0 16px;letter-spacing:.5px}
+.card .lead b{font-weight:400;color:var(--champ)}
+.opt{display:flex;gap:24px;align-items:center;padding:15px 0;border-top:1px solid rgba(201,169,110,.22)}
+.num{flex:0 0 46px;height:46px;border-radius:50%;border:1px solid var(--champ-d);display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:200;color:var(--champ)}
+.opt b{display:block;font-size:22px;font-weight:400;letter-spacing:1px;color:#fbf3e6}
+.opt small{display:block;font-size:17px;font-weight:200;color:var(--cream2);margin-top:4px;line-height:1.35;letter-spacing:.3px}
+.big{position:relative;margin-top:48px;padding:32px 30px 26px;color:#2a0f18;background:linear-gradient(135deg,#dcc08a,#c3a067)}
+.big .tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#2e1119;color:var(--champ);border:1px solid var(--champ-d);
+ padding:6px 22px;font-size:13px;letter-spacing:6px;text-transform:uppercase;font-weight:400;white-space:nowrap}
+.big .t{font-size:42px;font-weight:300;letter-spacing:2px;line-height:1.2}
+.big .t b{font-weight:500}
+.big .s{font-size:19px;margin-top:12px;font-weight:400;letter-spacing:.5px}
+.big .w{font-size:16px;margin-top:6px;font-weight:300;letter-spacing:3px;text-transform:uppercase}
+.foot{margin-top:38px}
+.foot .cta{font-size:20px;font-weight:300;letter-spacing:1px;color:#fbf3e6;line-height:1.5}
+.foot .cta b{font-weight:400;color:var(--champ)}
+.foot .fine{font-size:13px;font-weight:300;color:#b39c86;margin-top:12px;letter-spacing:1px}
+__EXTRA__
+</style></head><body>
+<svg id="fx" width="__W__" height="__H__" viewBox="0 0 __W__ __H__">
+ <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e6bd"/><stop offset=".5" stop-color="#d9ba7e"/><stop offset="1" stop-color="#b8935a"/></linearGradient></defs>
+ <g id="stars"></g>
+</svg>
+<div class="frame"></div><div class="frame2"></div>
+<div class="wrap">
+ <div class="eyebrow">Nur für meine Stammkundinnen</div>
+ <div class="rule"></div>
+ <h1>Eine Auszeit<br><span>verschenken</span></h1>
+ <div class="sub2">Zeit für Ruhe. Zeit nur für sich.</div>
+ <div class="sub">Mein Weihnachts-Dankeschön für deine Treue</div>
+ <div class="card">
+  <h2>Ab 100 € Gutscheinwert</h2>
+  <div class="lead">… suchst du dir dein Geschenk <b>im Wert von 30 €</b> selbst aus:</div>
+  <div class="opt"><div class="num">1</div><div><b>Upgrade für dich</b><small>als Extra bei deiner nächsten Behandlung</small></div></div>
+  <div class="opt"><div class="num">2</div><div><b>Upgrade zum Verschenken</b><small>kommt direkt mit auf den Gutschein</small></div></div>
+  <div class="opt"><div class="num">3</div><div><b>Goodie-Bag</b><small>persönlich für dich zusammengestellt, zum Behalten oder Weiterschenken</small></div></div>
+ </div>
+ <div class="big"><div class="tag">Mein Highlight</div>
+  <div class="t">__BIGT__</div>
+  <div class="s">50 € lege ich dir obendrauf + eine Goodie-Bag dazu</div>
+  <div class="w">Geschenke im Wert von 80 € für dich</div>
+ </div>
+ <div class="foot">
+  <div class="cta">__CTA__</div>
+  <div class="fine">Bonus nicht in bar auszahlbar · Einlösung nach Terminvereinbarung</div>
+ </div>
+</div>
+<script>
+const W=__W__,H=__H__,NS='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const g0=document.getElementById('stars');
+function star(x,y,r){
+ const h=r*.6,w=r*.04;
+ const g=el('g',{transform:`translate(${x} ${y})`},g0);
+ el('path',{d:`M0 ${-r} Q${w} ${-w} ${h} 0 Q${w} ${w} 0 ${r} Q${-w} ${w} ${-h} 0 Q${-w} ${-w} 0 ${-r}Z`,fill:'url(#sg)'},g);
+}
+__STARS__.forEach(([x,y,r])=>star(x*W,y*H,r));
+</script>
+</body></html>
