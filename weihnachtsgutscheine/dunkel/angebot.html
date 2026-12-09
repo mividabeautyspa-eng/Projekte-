@@ -46,6 +46,14 @@ h1{font-size:80px;margin-top:0;letter-spacing:12px}
 .big{margin-top:54px;padding:36px 30px 28px} .big .t{font-size:46px} .big .s{font-size:22px} .big .w{font-size:18px}
 .big .tag{font-size:20px;top:-23px;padding:10px 32px}
 .foot{margin-top:40px} .foot .cta{font-size:23px} .foot .fine{font-size:15px}
+.wrap{padding-top:94px;padding-left:100px;padding-right:100px}
+h1{font-size:86px;letter-spacing:12px}
+.sub2{font-size:31px;margin-top:22px} .sub{font-size:25px;margin-top:10px}
+.card{margin-top:36px;padding:28px 40px 20px} .card h2{font-size:29px} .card .lead{font-size:24px;margin:10px 0 14px}
+.opt{padding:13px 0;gap:22px} .num{flex-basis:56px;height:56px;font-size:24px} .opt b{font-size:27px} .opt small{font-size:21px;margin-top:2px}
+.big{margin-top:48px;padding:34px 30px 24px} .big .t{font-size:50px;line-height:1.15} .big .s{font-size:24px;margin-top:12px} .big .w{font-size:20px}
+.big .tag{font-size:21px;top:-24px;padding:10px 34px}
+.foot{margin-top:30px} .foot .cta{font-size:25px} .foot .fine{font-size:16px;margin-top:8px}
 </style></head><body>
 <svg id="fx" width="1080" height="1350" viewBox="0 0 1080 1350">
  <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e6bd"/><stop offset=".5" stop-color="#d9ba7e"/><stop offset="1" stop-color="#b8935a"/></linearGradient></defs>
@@ -64,7 +72,7 @@ h1{font-size:80px;margin-top:0;letter-spacing:12px}
   <div class="opt"><div class="num">3</div><div><b>Goodie-Bag</b><small>persönlich für dich zusammengestellt, zum Behalten oder Weiterschenken</small></div></div>
  </div>
  <div class="big"><div class="tag">Mein Highlight</div>
-  <div class="t">250 € zahlen – <b>300 € schenken</b></div>
+  <div class="t">250 € zahlen –<br><b>300 € schenken</b></div>
   <div class="s">50 € lege ich dir obendrauf + eine Goodie-Bag dazu</div>
   <div class="w">Geschenke im Wert von 80 € für dich</div>
  </div>
@@ -82,6 +90,6 @@ function star(x,y,r){
  const g=el('g',{transform:`translate(${x} ${y})`},g0);
  el('path',{d:`M0 ${-r} Q${w} ${-w} ${h} 0 Q${w} ${w} 0 ${r} Q${-w} ${w} ${-h} 0 Q${-w} ${-w} 0 ${-r}Z`,fill:'url(#sg)'},g);
 }
-[[.895,.12,54],[.945,.205,16],[.80,.055,11],[.075,.09,13],[.10,.18,22],[.065,.34,10],[.94,.40,12],[.06,.60,9],[.945,.70,10],[.115,.905,38],[.185,.945,13],[.90,.945,20],[.955,.895,9]].forEach(([x,y,r])=>star(x*W,y*H,r));
+[[.895,.12,54],[.945,.205,16],[.075,.09,13],[.072,.21,18],[.065,.34,10],[.94,.40,12],[.06,.60,9],[.945,.70,10],[.115,.905,38],[.185,.945,13],[.90,.945,20],[.955,.895,9]].forEach(([x,y,r])=>star(x*W,y*H,r));
 </script>
 </body></html>
